@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sample Coaching Academy — Classes 6–12, JEE & NEET Foundation</title>
+<meta name="description" content="Sample Coaching Academy PWA demo by PihNexa Technologies. Courses, batches, fees and admission enquiry — installable, works offline.">
+<meta name="theme-color" content="#0f2a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sample Coaching">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="icons/icon.svg" alt="" width="40" height="40">
+    <div>
+      <strong>Sample Coaching Academy</strong>
+      <span>Demo PWA by PihNexa Technologies</span>
+    </div>
+  </div>
+  <button id="installBtn" class="btn btn-gold" hidden>Install App</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Admissions Open · Session 2026–27</p>
+    <h1>Strong basics.<br>Daily practice.<br><span class="gold">Better results.</span></h1>
+    <p class="hero-sub">Classes 6–12, JEE &amp; NEET Foundation and Olympiad batches — small batches, weekly tests and personal attention for every student.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#admission">Book Free Demo Class</a>
+      <a class="btn btn-outline" href="#courses">View Courses</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>6–12</strong><span>Classes</span></div>
+      <div><strong>Weekly</strong><span>Tests</span></div>
+      <div><strong>Small</strong><span>Batches</span></div>
+      <div><strong>Free</strong><span>Demo Class</span></div>
+    </div>
+  </section>
+
+  <section id="courses" class="section">
+    <h2>Courses</h2>
+    <p class="section-sub">Choose your class. Fees are sample demo prices — final fees are confirmed at admission.</p>
+    <div class="cards" id="courseCards"></div>
+  </section>
+
+  <section id="batches" class="section">
+    <h2>Batch Timings</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Batch</th><th>Days</th><th>Time</th></tr></thead>
+        <tbody id="batchRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notices" class="section">
+    <h2>Notice Board</h2>
+    <ul class="notices" id="noticeList"></ul>
+  </section>
+
+  <section id="admission" class="section">
+    <h2>Admission Enquiry</h2>
+    <p class="section-sub">Fill this form — it opens WhatsApp with your details ready to send. No data is stored on any server in this demo.</p>
+    <form id="enquiryForm" class="form">
+      <label>Student Name<input name="student" required autocomplete="name" placeholder="e.g. Aarav Kumar"></label>
+      <label>Class
+        <select name="className" required>
+          <option value="">Select class</option>
+          <option>Class 6</option><option>Class 7</option><option>Class 8</option>
+          <option>Class 9</option><option>Class 10</option><option>Class 11</option>
+          <option>Class 12</option><option>JEE Foundation</option><option>NEET Foundation</option>
+        </select>
+      </label>
+      <label>Parent Mobile<input name="mobile" required inputmode="tel" pattern="[0-9+ ]{10,15}" placeholder="10-digit mobile number"></label>
+      <label>Message<textarea name="message" rows="3" placeholder="Any question? (optional)"></textarea></label>
+      <button type="submit" class="btn btn-gold btn-block">Send Enquiry on WhatsApp</button>
+      <p class="form-note" id="formNote" role="status"></p>
+    </form>
+  </section>
+
+  <section class="section contact">
+    <h2>Contact</h2>
+    <p>Sample Coaching Academy (Demo)<br>Lucknow, Uttar Pradesh</p>
+    <div class="hero-actions">
+      <a class="btn btn-outline" href="tel:+917992203671">Call: 79922 03671</a>
+      <a class="btn btn-outline" href="https://wa.me/917307852235?text=Namaste%2C%20mujhe%20coaching%20admission%20ki%20jaankari%20chahiye" target="_blank" rel="noopener">WhatsApp: 73078 52235</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Sample Coaching Academy · Demo PWA by <a href="https://www.pihnexa.co.in" target="_blank" rel="noopener">PihNexa Technologies</a></p>
+  <p id="offlineNote" class="offline-note" hidden>You are offline — showing saved content.</p>
+</footer>
+
+<nav class="bottom-nav" aria-label="Main">
+  <a href="#courses">Courses</a>
+  <a href="#batches">Batches</a>
+  <a href="#notices">Notices</a>
+  <a href="#admission">Admission</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>

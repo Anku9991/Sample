@@ -1,0 +1,1 @@
+{"hosting":{"cleanUrls":true,"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"sw.js"},{"headers":[{"key":"Content-Type","value":"application/manifest+json"}],"source":"manifest.webmanifest"}],"ignore":["firebase.json",".firebaserc","**/.*","**/node_modules/**","README.md"],"public":"."}}
